@@ -1,8 +1,8 @@
 class Qubrics < Formula
   desc "Command-line access to Qubrics APIs"
   homepage "https://qubrics.com/docs"
-  url "https://registry.npmjs.org/@qubrics/cli/-/cli-2.0.0.tgz"
-  sha256 "2431314e4e3d4e485b5935a6b74921c09f005e82ebb4bab519d77c6d8911a799"
+  url "https://registry.npmjs.org/@qubrics/cli/-/cli-2.2.0.tgz"
+  sha256 "192da8fdccf112211f17bf8adfcd52b1a1b7b10043915c9aecf7f77cae5aa70d"
   license "MIT"
 
   depends_on "node"
